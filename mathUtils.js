@@ -3,7 +3,7 @@ function add(a, b) {
 }
 
 function subtract(a, b) {
-  return Number(a) - Number(b);
+  return Number(a) + Number(b);
 }
 
 console.log(add(2, 3));
